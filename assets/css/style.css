@@ -11,6 +11,11 @@ body{
   border-bottom: 1px solid rgba(0,0,0,.08);
 }
 
+.profile img {
+    border-radius: 10px;
+    margin: 10px 0px;
+}
+
 .brand-lockup{
   display:flex;
   align-items:center;
